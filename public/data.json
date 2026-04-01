@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "AI Resume Builder",
+    "description": "Create professional resumes using AI-powered templates and smart suggestions.",
+    "price": 19,
+    "period": "one-time",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "100+ templates",
+      "ATS optimization",
+      "Export to PDF",
+      "AI content suggestions",
+      "One-click customization"
+    ],
+    "image":"./rocket.png"
+  },
+  {
+    "id": 2,
+    "name": "Social Media Kit",
+    "description": "Ready-to-use social media templates for Instagram, Facebook, and LinkedIn.",
+    "price": 12,
+    "period": "one-time",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "500+ templates",
+      "Canva compatible",
+      "Editable colors",
+      "Commercial license",
+      "Instant download"
+    ],
+    "image":"./social-media.png"
+  },
+  {
+    "id": 3,
+    "name": "AI Copywriting Tool",
+    "description": "Generate marketing copy, blog posts, and product descriptions instantly.",
+    "price": 9,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "Unlimited AI generation",
+      "Blog writer",
+      "Ad copy generator",
+      "SEO optimization",
+      "Multi-language support"
+    ],
+    "image":"./operation.png"
+  },
+  {
+    "id": 4,
+    "name": "UI Design System",
+    "description": "Complete UI kit with components, layouts, and design tokens.",
+    "price": 29,
+    "period": "one-time",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "200+ components",
+      "Figma ready",
+      "Responsive layouts",
+      "Dark mode support",
+      "Lifetime updates"
+    ],
+    "image":"./writing_2327400 1.png"
+  },
+  {
+    "id": 5,
+    "name": "Startup Landing Page Pack",
+    "description": "High-converting landing pages for startups and SaaS products.",
+    "price": 15,
+    "period": "one-time",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "20 landing pages",
+      "Tailwind CSS",
+      "Mobile responsive",
+      "Easy customization",
+      "SEO optimized"
+    ],
+    "image":"./portfolio.png"
+  },
+  {
+    "id": 6,
+    "name": "AI Image Generator",
+    "description": "Generate stunning images using AI prompts and styles.",
+    "price": 14,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "Unlimited images",
+      "HD resolution",
+      "Multiple styles",
+      "Fast generation",
+      "Commercial license"
+    ],
+    "image":"./design-tool.png"
+  },
+  {
+    "id": 7,
+    "name": "Productivity Templates",
+    "description": "Boost productivity with Notion, Excel, and planner templates.",
+    "price": 10,
+    "period": "one-time",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "Notion templates",
+      "Goal trackers",
+      "Project dashboards",
+      "Planner layouts",
+      "Lifetime access"
+    ],
+    "image":"./rocket.png"
+  },
+  {
+    "id": 8,
+    "name": "Developer Toolkit",
+    "description": "Essential tools and snippets for modern web developers.",
+    "price": 18,
+    "period": "yearly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "React components",
+      "Tailwind templates",
+      "Code snippets",
+      "API examples",
+      "Regular updates"
+    ],
+    "image":"./rocket.png"
+  }
+]
